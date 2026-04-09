@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Restaurante Sabores del Mundo</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background-image: url('https://images.unsplash.com/photo-1504674900247-0877df9cc836');
+      background-size: cover;
+      background-attachment: fixed;
+      color: #333;
+    }
+
+    header {
+      background-color: rgba(0,0,0,0.8);
+      color: white;
+      padding: 15px;
+      text-align: center;
+    }
+
+    nav a {
+      color: white;
+      margin: 0 10px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    section {
+      padding: 40px;
+      background-color: rgba(255,255,255,0.9);
+      margin: 20px;
+      border-radius: 10px;
+    }
+
+    h2 {
+      text-align: center;
+    }
+
+    /* MENÚ CON IMÁGENES */
+    .menu-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+    }
+
+    .platillo {
+      text-align: center;
+    }
+
+    .platillo img {
+      width: 100%;
+      border-radius: 10px;
+      height: 150px;
+      object-fit: cover;
+    }
+
+    form input, form button {
+      display: block;
+      margin: 10px auto;
+      padding: 10px;
+      width: 80%;
+      max-width: 300px;
+    }
+
+    button {
+      background-color: #333;
+      color: white;
+      border: none;
+      cursor: pointer;
+    }
+
+    footer {
+      background-color: rgba(0,0,0,0.8);
+      color: white;
+      text-align: center;
+      padding: 15px;
+    }
+
+    /* BOTÓN WHATSAPP */
+    .whatsapp {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background-color: #25D366;
+      color: white;
+      padding: 15px;
+      border-radius: 50%;
+      text-decoration: none;
+      font-size: 20px;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>Restaurante Sabores del Mundo</h1>
+  <nav>
+    <a href="#inicio">Inicio</a>
+    <a href="#menu">Menú</a>
+    <a href="#reservas">Reservas</a>
+    <a href="#acerca">Acerca de</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+</header>
+
+<section id="inicio">
+  <h2>Bienvenido</h2>
+  <p style="text-align:center;">Disfruta de una experiencia gastronómica única con platillos de todo el mundo.</p>
+</section>
+
+<section id="menu">
+  <h2>Menú</h2>
+
+  <div class="menu-container">
+
+    <div class="platillo">
+      <img src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092">
+      <p>Tacos gourmet - $120</p>
+    </div>
+
+    <div class="platillo">
+      <img src="https://www.modernhoney.com/wp-content/uploads/2018/08/Fettuccine-Alfredo-Recipe-1.jpg">
+      <p>Pasta Alfredo - $150</p>
+    </div>
+
+    <div class="platillo">
+      <img src="https://images.unsplash.com/photo-1550547660-d9450f859349">
+      <p>Hamburguesa especial - $130</p>
+    </div>
+
+    <div class="platillo">
+      <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb">
+      <p>Postre del día - $80</p>
+    </div>
+
+  </div>
+</section>
+
+<section id="reservas">
+  <h2>Reservas</h2>
+  <form>
+    <input type="text" placeholder="Nombre" required>
+    <input type="date" required>
+    <input type="time" required>
+    <button type="submit">Reservar</button>
+  </form>
+</section>
+
+<section id="acerca">
+  <h2>Acerca de nosotros</h2>
+  <p>Somos un restaurante dedicado a ofrecer comida internacional con ingredientes frescos y de alta calidad.</p>
+</section>
+
+<section id="contacto">
+  <h2>Contacto</h2>
+  <p>Teléfono: 442-123-4567</p>
+  <p>Email: contacto@sabores.com</p>
+</section>
+
+<section id="terminos">
+  <h2>Términos y condiciones</h2>
+  <p>El uso de este sitio implica la aceptación de nuestras políticas.</p>
+
+  <h2>Política de privacidad</h2>
+  <p>No compartimos tu información personal con terceros.</p>
+</section>
+
+<footer>
+  <p>© 2026 Restaurante Sabores del Mundo</p>
+</footer>
+
+<!-- BOTÓN WHATSAPP -->
+<a class="whatsapp" href="https://wa.me/524421234567" target="_blank">
+  💬
+</a>
+
+</body>
+</html>
